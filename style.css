@@ -1,0 +1,106 @@
+/* 全体設定 */
+body {
+    margin: 0;
+    overflow: hidden;
+    background-color: #2c3e50;
+    font-family: "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", "Hiragino Sans", Meiryo, sans-serif;
+    width: 100vw;
+    height: 100vh;
+}
+
+.profile-card {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    color: white;
+    z-index: 100;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 20px;
+    border-radius: 15px;
+    backdrop-filter: blur(5px);
+}
+
+/* 吸い込みエリア（外枠） */
+.info-target {
+    position: absolute;
+    top: 50%;
+    right: 5%;
+    transform: translateY(-50%);
+    width: 380px;
+    height: 480px;
+    border: 3px dashed rgba(255, 255, 255, 0.2);
+    border-radius: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1;
+}
+
+.info-target span {
+    color: rgba(255, 255, 255, 0.1);
+    font-size: 2.5rem;
+    font-weight: bold;
+    pointer-events: none;
+}
+
+/* 詳細表示エリア：中身を中央に寄せる設定 */
+.details-memo {
+    position: absolute;
+    top: 50%;
+    right: 5%;
+    transform: translateY(-50%);
+    width: 380px; /* 枠と同じ幅にする */
+    height: 480px; /* 枠と同じ高さにする */
+    display: flex;
+    align-items: center;    /* 上下中央 */
+    justify-content: center; /* 左右中央 */
+    z-index: 50;
+    pointer-events: none;
+}
+
+#details-text {
+    color: white;
+    padding: 30px;
+    font-size: 1rem;
+    line-height: 1.6;
+    text-align: center; /* ★ テキストを中央揃えにする */
+}
+
+#details-text h3 {
+    color: #f1c40f;
+    margin-top: 0;
+    display: inline-block; /* センターラインを文字幅に合わせる */
+    border-bottom: 2px solid rgba(241, 196, 15, 0.3);
+    padding-bottom: 8px;
+    margin-bottom: 20px;
+}
+
+#details-text ul {
+    padding: 0;
+    list-style: none; /* ★ リストの黒丸を消して中央に配置しやすくする */
+}
+
+#details-text li {
+    margin-bottom: 8px;
+}
+
+/* 本のスタイル (変更なし) */
+.book {
+    position: absolute;
+    width: 220px;
+    height: 60px;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    cursor: grab;
+    user-select: none;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+    font-weight: bold;
+    z-index: 10;
+}
+#icon1 { background: #27ae60; }
+#icon2 { background: #8e44ad; }
+#icon3 { background: #2980b9; }
+#icon4 { background: #d35400; }
